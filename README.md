@@ -109,6 +109,7 @@ This is the template used to add new items, you can easily copy and modify it.
 |------------------|-----------------|-----------------|
 | Suspension/Hibernation | [Nyrna](https://nyrna.merritt.codes/) | Most common methods to enable the idle/sleep state of the computer |
 | Rufus | [Ventoy](https://www.ventoy.net/en/index.html) | The most used USB flasher program on Windows |
+| Caffeine / Amphetamine | [Lidless](https://github.com/Yang-YTY123/screen-off-keep-awake) | Open-source (MIT) Windows GUI that truly powers off the laptop panel while keeping the machine awake, so long-running jobs keep going; one key wakes it. |
 
 - [Back to top](#index)
 
